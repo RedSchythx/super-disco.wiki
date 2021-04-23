@@ -1,0 +1,2 @@
+# ****Welcome to the super-disco wiki!
+_**This is the start to a beautiful career in Front end development, perhaps this first project can open doors to many more excellent projects. Its time I stopped fiddling my fingers and took action and create rather than read and watch, mistakes will be mad, more comical then others, but there is a start to something and it can only happen with the first step.**_
